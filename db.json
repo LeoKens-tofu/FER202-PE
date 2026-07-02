@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "Admin",
+      "fullName": "Administrator"
+    },
+    {
+      "id": "2",
+      "username": "user1",
+      "password": "user123",
+      "role": "User",
+      "fullName": "Nguyen Van A"
+    },
+    {
+      "id": "3",
+      "username": "manager",
+      "password": "mgr123",
+      "role": "User",
+      "fullName": "Tran Thi B"
+    }
+  ],
+  "categories": [
+    {
+      "id": "2",
+      "name": "FastFood"
+    },
+    {
+      "id": "3",
+      "name": "Fine Dining"
+    },
+    {
+      "id": "4",
+      "name": "Buffet"
+    },
+    {
+      "id": "5",
+      "name": "Pizza"
+    },
+    {
+      "id": "6",
+      "name": "Seafood"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "4",
+      "name": "Pizza Hut HN",
+      "categoryId": 2,
+      "owner": "Tuan",
+      "address": "Cau Giay",
+      "priceMin": 80000,
+      "priceMax": 250000,
+      "openDate": "10/11/2021"
+    },
+    {
+      "id": "5",
+      "name": "Bun Bo Hue Ngon",
+      "categoryId": 1,
+      "owner": "Nga",
+      "address": "Dong Da",
+      "priceMin": 30000,
+      "priceMax": 60000,
+      "openDate": "05/06/2017"
+    },
+    {
+      "id": "6",
+      "name": "Sushi Sasa",
+      "categoryId": 3,
+      "owner": "Duc",
+      "address": "Tay Ho",
+      "priceMin": 200000,
+      "priceMax": 800000,
+      "openDate": "14/02/2022"
+    },
+    {
+      "id": "7",
+      "name": "Banh Mi 25",
+      "categoryId": 2,
+      "owner": "Thu",
+      "address": "Hoan Kiem",
+      "priceMin": 25000,
+      "priceMax": 45000,
+      "openDate": "25/12/2023"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
